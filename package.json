@@ -22,6 +22,7 @@
     "astro",
     "sitemap",
     "image-sitemap",
+    "images",
     "seo",
     "lastmod",
     "zero-dependency"
