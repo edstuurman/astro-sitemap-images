@@ -1,0 +1,54 @@
+{
+  "name": "astro-sitemap-images",
+  "version": "1.0.0",
+  "description": "Zero-dependency Astro integration that enriches @astrojs/sitemap XML files with image sitemap tags, authentic lastmod timestamps, and a sitemap.xml alias.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "Ed Stuurman",
+    "url": "https://www.stuurman.com"
+  },
+  "homepage": "https://github.com/edstuurman/astro-sitemap-images#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/edstuurman/astro-sitemap-images.git"
+  },
+  "bugs": {
+    "url": "https://github.com/edstuurman/astro-sitemap-images/issues"
+  },
+  "keywords": [
+    "astro-integration",
+    "withastro",
+    "astro",
+    "sitemap",
+    "image-sitemap",
+    "seo",
+    "lastmod",
+    "zero-dependency"
+  ],
+  "peerDependencies": {
+    "astro": ">=4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "astro": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}
